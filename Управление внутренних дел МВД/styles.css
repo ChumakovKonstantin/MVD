@@ -1,0 +1,50 @@
+/* Базовые стили */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #f8f9fa; color: #333; }
+
+/* Навигация */
+.nav { background: #0039a6; color: white; padding: 1rem; display: flex; justify-content: space-between; }
+.nav a { color: white; text-decoration: none; margin: 0 1rem; padding: 0.5rem 1rem; border-radius: 4px; }
+.nav a:hover { background: rgba(255,255,255,0.1); }
+.nav .active { background: #d32f2f; }
+
+/* Карточки */
+.card { background: white; border-radius: 10px; padding: 2rem; box-shadow: 0 5px 15px rgba(0,0,0,0.1); margin: 1rem 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+
+/* Кнопки */
+.btn { display: inline-block; padding: 0.8rem 1.5rem; border-radius: 5px; text-decoration: none; border: none; cursor: pointer; }
+.btn-primary { background: #d32f2f; color: white; }
+.btn-secondary { background: #0039a6; color: white; }
+.btn-block { width: 100%; }
+
+/* Формы */
+.form-group { margin-bottom: 1.5rem; }
+.form-group label { display: block; margin-bottom: 0.5rem; color: #555; }
+.form-group input, .form-group select { width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; }
+
+/* Уведомления */
+.flash { padding: 1rem; margin: 1rem 0; border-radius: 5px; animation: fadeIn 0.3s; }
+.flash.success { background: #4CAF50; color: white; }
+.flash.error { background: #f44336; color: white; }
+.flash.info { background: #2196F3; color: white; }
+
+/* Анимации */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* Герой секция */
+.hero { 
+    background: linear-gradient(rgba(0,57,166,0.9), rgba(0,39,102,0.9)), 
+                url('https://images.unsplash.com/photo-1589652717521-10c0d092dea9?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover; color: white; text-align: center; padding: 4rem 1rem;
+}
+.hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+
+/* Иконки */
+.icon { font-size: 2.5rem; color: #0039a6; margin-bottom: 1rem; }
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .nav { flex-direction: column; align-items: center; }
+    .nav a { margin: 0.3rem; }
+}
